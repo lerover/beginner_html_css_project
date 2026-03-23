@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">MyPortfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <h1>My Projects</h1>
+            <p>A collection of my learning projects and experiments</p>
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                <button class="filter-btn" data-filter="responsive">Responsive</button>
+                <button class="filter-btn" data-filter="challenge">Challenges</button>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-section">
+            <div class="projects-grid">
+                
+                <!-- Project Card 1 -->
+                <article class="project-card" data-category="html-css">
+                    <div class="project-image">
+                        <img src="./assets/img/pj1.jpg" 
+                             alt="Portfolio Website Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Personal Portfolio</h3>
+                        <p>My first complete multi-page website built with HTML and CSS. 
+                           Features responsive design and modern styling.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card" data-category="html-css">
+                    <div class="project-image">
+                        <img src="./assets/img/pj2.jpg" 
+                             alt="Landing Page Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Product Landing Page</h3>
+                        <p>A single-page landing page with hero section, features, 
+                           and call-to-action sections.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 3 -->
+                <article class="project-card" data-category="responsive">
+                    <div class="project-image">
+                        <img src="./assets/img/pj3.jpg" 
+                             alt="Responsive Layout Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Responsive Dashboard</h3>
+                        <p>A dashboard layout using CSS Grid that adapts beautifully 
+                           from desktop to mobile screens.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Media Queries</span>
+                            <span class="tag">Mobile-First</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 4 -->
+                <article class="project-card" data-category="challenge">
+                    <div class="project-image">
+                        <img src="./assets/img/pj4.jpg" 
+                             alt="Form Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Styled Contact Form</h3>
+                        <p>A beautiful, accessible contact form with custom styling, 
+                           validation states, and responsive layout.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">Forms</span>
+                            <span class="tag">Accessibility</span>
+                            <span class="tag">CSS</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 5 -->
+                <article class="project-card" data-category="challenge">
+                    <div class="project-image">
+                        <img src="./assets/img/pj5.jpg" 
+                             alt="CSS Animations Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Animated Components</h3>
+                        <p>Exploring CSS animations, transitions, and keyframes 
+                           through interactive UI components.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">Animations</span>
+                            <span class="tag">Transitions</span>
+                            <span class="tag">CSS</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 6 -->
+                <article class="project-card" data-category="responsive">
+                    <div class="project-image">
+                        <img src="./assets/img/pj6.jpg" 
+                             alt="Navigation Project">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Live →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <h3>Mobile Navigation</h3>
+                        <p>A responsive navigation menu that transforms from desktop 
+                           horizontal to mobile hamburger menu.</p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">Navigation</span>
+                            <span class="tag">Mobile</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link">🔍 Live Demo</a>
+                            <a href="#" class="project-link">💻 Source Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Learning Journey Section -->
+        <section class="learning-section">
+            <h2>My Learning Journey</h2>
+            
+            <div class="learning-cards">
+                <div class="learning-card">
+                    <div class="learning-icon">📚</div>
+                    <h3>HTML Fundamentals</h3>
+                    <ul>
+                        <li>Semantic HTML5 elements</li>
+                        <li>Document structure</li>
+                        <li>Forms and inputs</li>
+                        <li>Accessibility basics</li>
+                    </ul>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-icon">🎨</div>
+                    <h3>CSS Styling</h3>
+                    <ul>
+                        <li>Selectors and specificity</li>
+                        <li>Box model mastery</li>
+                        <li>Colors, fonts, spacing</li>
+                        <li>CSS variables</li>
+                    </ul>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-icon">📐</div>
+                    <h3>Layouts &amp; Responsive</h3>
+                    <ul>
+                        <li>Flexbox layouts</li>
+                        <li>CSS Grid systems</li>
+                        <li>Media queries</li>
+                        <li>Mobile-first design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MyPortfolio</h3>
+                <p>Learning web development one page at a time.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Email">📧</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Your Name. Built with ❤️ and lots of ☕</p>
+        </div>
+    </footer>
+</body>
+</html>

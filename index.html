@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">MyPortfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hello, I'm <span class="highlight">Your Name</span></h1>
+                <p class="hero-subtitle">Aspiring Web Developer &amp; Designer</p>
+                <p class="hero-description">
+                    Welcome to my portfolio! I'm learning to build beautiful, 
+                    functional websites. This site showcases my HTML and CSS skills.
+                </p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">View My Work</a>
+                    <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./assets/img/pitbull.jpg" 
+                     alt="Your Name - Profile Photo">
+            </div>
+        </section>
+
+        <!-- Skills Preview Section -->
+        <section class="skills-preview">
+            <h2>What I'm Learning</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup and document structure</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS3</h3>
+                    <p>Styling, layouts, and responsive design</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first approach to web development</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="featured-projects">
+            <h2>Featured Projects</h2>
+            <div class="project-preview-grid">
+                <article class="project-card">
+                    <img src="assets/img/dog1.jpg" 
+                         alt="Project 1 Screenshot">
+                    <div class="project-card-content">
+                        <h3>My First Website</h3>
+                        <p>A simple landing page built with HTML &amp; CSS</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/img/kidanddog.jpg" 
+                         alt="Project 2 Screenshot">
+                    <div class="project-card-content">
+                        <h3>Responsive Layout</h3>
+                        <p>A responsive grid layout example</p>
+                        <div class="project-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <a href="projects.html" class="btn btn-primary view-all-btn">View All Projects →</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MyPortfolio</h3>
+                <p>Learning web development one page at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub">📧</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Your Name. Built with ❤️ and lots of ☕</p>
+        </div>
+    </footer>
+</body>
+</html>

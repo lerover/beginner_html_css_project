@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">MyPortfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <h1>Get In Touch</h1>
+            <p>Have a question or want to work together? I'd love to hear from you!</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="contact-grid">
+                
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    
+                    <p class="contact-intro">
+                        Feel free to reach out for collaborations, questions, or just to say hello! 
+                        I'll get back to you as soon as possible.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>your.email@example.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p>Your City, Country</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-details">
+                                <h3>Availability</h3>
+                                <p>Monday - Friday, 9AM - 6PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-connect">
+                        <h3>Connect With Me</h3>
+                        
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn github">
+                                <span>🐙</span> GitHub
+                            </a>
+                            
+                            <a href="#" class="social-btn linkedin">
+                                <span>💼</span> LinkedIn
+                            </a>
+                            
+                            <a href="#" class="social-btn twitter">
+                                <span>🐦</span> Twitter
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Send Me a Message</h2>
+                    
+                    <form class="contact-form" action="#" method="POST">
+                        
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                placeholder="Enter your full name"
+                                required
+                                minlength="2"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="question">General Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="5" 
+                                placeholder="Write your message here..."
+                                required
+                                minlength="10"
+                            ></textarea>
+                            <span class="help-text">Minimum 10 characters</span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">
+                                Subscribe to my newsletter for updates on new projects
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                📤 Send Message
+                            </button>
+                            <button type="reset" class="btn btn-secondary">
+                                Clear Form
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>🤔 What technologies do you work with?</h3>
+                    <p>Currently focused on HTML, CSS, and responsive web design. 
+                       I'm excited to learn JavaScript next!</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>⏱️ What's your typical response time?</h3>
+                    <p>I aim to respond to all messages within 24-48 hours. 
+                       For urgent matters, please mention it in your message.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>🤝 Are you open to collaborations?</h3>
+                    <p>Absolutely! I love working with fellow learners and developers. 
+                       Feel free to reach out with your ideas.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>📚 Can I use your projects for learning?</h3>
+                    <p>Yes! Feel free to explore my code and use it for reference. 
+                       Please give credit if you use significant portions.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MyPortfolio</h3>
+                <p>Learning web development one page at a time.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Email">📧</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Your Name. Built with ❤️ and lots of ☕</p>
+        </div>
+    </footer>
+</body>
+</html>
